@@ -1,0 +1,838 @@
+{
+  "song": "It's A Long Way To The Top",
+  "artist": "AC/DC",
+  "difficulty": "easy",
+  "strings": 3,
+  "noteCount": 207,
+  "notes": [
+    {
+      "timeMs": 3179,
+      "string": 1
+    },
+    {
+      "timeMs": 3638,
+      "string": 1
+    },
+    {
+      "timeMs": 4328,
+      "string": 1
+    },
+    {
+      "timeMs": 5018,
+      "string": 1
+    },
+    {
+      "timeMs": 5478,
+      "string": 1
+    },
+    {
+      "timeMs": 6167,
+      "string": 1
+    },
+    {
+      "timeMs": 6857,
+      "string": 1
+    },
+    {
+      "timeMs": 7317,
+      "string": 1
+    },
+    {
+      "timeMs": 8006,
+      "string": 1
+    },
+    {
+      "timeMs": 8696,
+      "string": 1
+    },
+    {
+      "timeMs": 9156,
+      "string": 1
+    },
+    {
+      "timeMs": 9845,
+      "string": 2
+    },
+    {
+      "timeMs": 10535,
+      "string": 2
+    },
+    {
+      "timeMs": 14213,
+      "string": 1
+    },
+    {
+      "timeMs": 14673,
+      "string": 1
+    },
+    {
+      "timeMs": 15363,
+      "string": 1
+    },
+    {
+      "timeMs": 16052,
+      "string": 1
+    },
+    {
+      "timeMs": 16512,
+      "string": 1
+    },
+    {
+      "timeMs": 17202,
+      "string": 2
+    },
+    {
+      "timeMs": 17891,
+      "string": 2
+    },
+    {
+      "timeMs": 21279,
+      "string": 1
+    },
+    {
+      "timeMs": 21956,
+      "string": 1
+    },
+    {
+      "timeMs": 22633,
+      "string": 1
+    },
+    {
+      "timeMs": 23084,
+      "string": 1
+    },
+    {
+      "timeMs": 23760,
+      "string": 1
+    },
+    {
+      "timeMs": 24437,
+      "string": 2
+    },
+    {
+      "timeMs": 25114,
+      "string": 2
+    },
+    {
+      "timeMs": 28497,
+      "string": 1
+    },
+    {
+      "timeMs": 29174,
+      "string": 1
+    },
+    {
+      "timeMs": 29851,
+      "string": 1
+    },
+    {
+      "timeMs": 30302,
+      "string": 1
+    },
+    {
+      "timeMs": 30978,
+      "string": 1
+    },
+    {
+      "timeMs": 31655,
+      "string": 2
+    },
+    {
+      "timeMs": 32332,
+      "string": 2
+    },
+    {
+      "timeMs": 35680,
+      "string": 1
+    },
+    {
+      "timeMs": 36349,
+      "string": 1
+    },
+    {
+      "timeMs": 37018,
+      "string": 1
+    },
+    {
+      "timeMs": 37464,
+      "string": 1
+    },
+    {
+      "timeMs": 38134,
+      "string": 1
+    },
+    {
+      "timeMs": 38803,
+      "string": 1
+    },
+    {
+      "timeMs": 39249,
+      "string": 1
+    },
+    {
+      "timeMs": 39918,
+      "string": 1
+    },
+    {
+      "timeMs": 40587,
+      "string": 1
+    },
+    {
+      "timeMs": 41033,
+      "string": 1
+    },
+    {
+      "timeMs": 41702,
+      "string": 1
+    },
+    {
+      "timeMs": 42371,
+      "string": 1
+    },
+    {
+      "timeMs": 42818,
+      "string": 1
+    },
+    {
+      "timeMs": 43487,
+      "string": 1
+    },
+    {
+      "timeMs": 44156,
+      "string": 1
+    },
+    {
+      "timeMs": 44602,
+      "string": 1
+    },
+    {
+      "timeMs": 45271,
+      "string": 1
+    },
+    {
+      "timeMs": 45940,
+      "string": 1
+    },
+    {
+      "timeMs": 46386,
+      "string": 1
+    },
+    {
+      "timeMs": 47948,
+      "string": 1
+    },
+    {
+      "timeMs": 48394,
+      "string": 1
+    },
+    {
+      "timeMs": 49732,
+      "string": 1
+    },
+    {
+      "timeMs": 50178,
+      "string": 1
+    },
+    {
+      "timeMs": 51516,
+      "string": 1
+    },
+    {
+      "timeMs": 51963,
+      "string": 1
+    },
+    {
+      "timeMs": 53301,
+      "string": 1
+    },
+    {
+      "timeMs": 53747,
+      "string": 1
+    },
+    {
+      "timeMs": 55085,
+      "string": 1
+    },
+    {
+      "timeMs": 55531,
+      "string": 1
+    },
+    {
+      "timeMs": 56870,
+      "string": 1
+    },
+    {
+      "timeMs": 57316,
+      "string": 1
+    },
+    {
+      "timeMs": 58654,
+      "string": 1
+    },
+    {
+      "timeMs": 59100,
+      "string": 1
+    },
+    {
+      "timeMs": 60438,
+      "string": 0
+    },
+    {
+      "timeMs": 60884,
+      "string": 0
+    },
+    {
+      "timeMs": 62669,
+      "string": 1
+    },
+    {
+      "timeMs": 63561,
+      "string": 0
+    },
+    {
+      "timeMs": 64453,
+      "string": 0
+    },
+    {
+      "timeMs": 68198,
+      "string": 0
+    },
+    {
+      "timeMs": 69739,
+      "string": 1
+    },
+    {
+      "timeMs": 70619,
+      "string": 0
+    },
+    {
+      "timeMs": 71499,
+      "string": 0
+    },
+    {
+      "timeMs": 75241,
+      "string": 0
+    },
+    {
+      "timeMs": 78543,
+      "string": 1
+    },
+    {
+      "timeMs": 82285,
+      "string": 2
+    },
+    {
+      "timeMs": 83825,
+      "string": 1
+    },
+    {
+      "timeMs": 85586,
+      "string": 0
+    },
+    {
+      "timeMs": 87567,
+      "string": 1
+    },
+    {
+      "timeMs": 92407,
+      "string": 2
+    },
+    {
+      "timeMs": 95926,
+      "string": 2
+    },
+    {
+      "timeMs": 99005,
+      "string": 2
+    },
+    {
+      "timeMs": 99445,
+      "string": 2
+    },
+    {
+      "timeMs": 102524,
+      "string": 0
+    },
+    {
+      "timeMs": 102964,
+      "string": 2
+    },
+    {
+      "timeMs": 106483,
+      "string": 2
+    },
+    {
+      "timeMs": 110002,
+      "string": 2
+    },
+    {
+      "timeMs": 113081,
+      "string": 2
+    },
+    {
+      "timeMs": 113521,
+      "string": 2
+    },
+    {
+      "timeMs": 117232,
+      "string": 1
+    },
+    {
+      "timeMs": 118997,
+      "string": 2
+    },
+    {
+      "timeMs": 120768,
+      "string": 1
+    },
+    {
+      "timeMs": 122540,
+      "string": 2
+    },
+    {
+      "timeMs": 124311,
+      "string": 1
+    },
+    {
+      "timeMs": 126082,
+      "string": 2
+    },
+    {
+      "timeMs": 127853,
+      "string": 1
+    },
+    {
+      "timeMs": 129625,
+      "string": 2
+    },
+    {
+      "timeMs": 134907,
+      "string": 2
+    },
+    {
+      "timeMs": 136222,
+      "string": 2
+    },
+    {
+      "timeMs": 136661,
+      "string": 2
+    },
+    {
+      "timeMs": 137319,
+      "string": 1
+    },
+    {
+      "timeMs": 141924,
+      "string": 2
+    },
+    {
+      "timeMs": 144227,
+      "string": 2
+    },
+    {
+      "timeMs": 144665,
+      "string": 2
+    },
+    {
+      "timeMs": 148942,
+      "string": 2
+    },
+    {
+      "timeMs": 149380,
+      "string": 2
+    },
+    {
+      "timeMs": 149819,
+      "string": 2
+    },
+    {
+      "timeMs": 150257,
+      "string": 0
+    },
+    {
+      "timeMs": 150696,
+      "string": 2
+    },
+    {
+      "timeMs": 151135,
+      "string": 0
+    },
+    {
+      "timeMs": 152889,
+      "string": 1
+    },
+    {
+      "timeMs": 154205,
+      "string": 2
+    },
+    {
+      "timeMs": 155740,
+      "string": 1
+    },
+    {
+      "timeMs": 156179,
+      "string": 0
+    },
+    {
+      "timeMs": 159249,
+      "string": 1
+    },
+    {
+      "timeMs": 159690,
+      "string": 1
+    },
+    {
+      "timeMs": 160352,
+      "string": 1
+    },
+    {
+      "timeMs": 160793,
+      "string": 1
+    },
+    {
+      "timeMs": 161455,
+      "string": 1
+    },
+    {
+      "timeMs": 162116,
+      "string": 1
+    },
+    {
+      "timeMs": 162558,
+      "string": 1
+    },
+    {
+      "timeMs": 163219,
+      "string": 1
+    },
+    {
+      "timeMs": 163881,
+      "string": 1
+    },
+    {
+      "timeMs": 164322,
+      "string": 1
+    },
+    {
+      "timeMs": 164984,
+      "string": 1
+    },
+    {
+      "timeMs": 165646,
+      "string": 1
+    },
+    {
+      "timeMs": 166087,
+      "string": 1
+    },
+    {
+      "timeMs": 166743,
+      "string": 1
+    },
+    {
+      "timeMs": 167398,
+      "string": 1
+    },
+    {
+      "timeMs": 167836,
+      "string": 1
+    },
+    {
+      "timeMs": 168491,
+      "string": 1
+    },
+    {
+      "timeMs": 169147,
+      "string": 1
+    },
+    {
+      "timeMs": 169584,
+      "string": 1
+    },
+    {
+      "timeMs": 170240,
+      "string": 1
+    },
+    {
+      "timeMs": 170896,
+      "string": 1
+    },
+    {
+      "timeMs": 171333,
+      "string": 1
+    },
+    {
+      "timeMs": 171989,
+      "string": 1
+    },
+    {
+      "timeMs": 172644,
+      "string": 1
+    },
+    {
+      "timeMs": 173081,
+      "string": 1
+    },
+    {
+      "timeMs": 173737,
+      "string": 1
+    },
+    {
+      "timeMs": 174393,
+      "string": 1
+    },
+    {
+      "timeMs": 174830,
+      "string": 1
+    },
+    {
+      "timeMs": 175486,
+      "string": 1
+    },
+    {
+      "timeMs": 176142,
+      "string": 1
+    },
+    {
+      "timeMs": 176579,
+      "string": 1
+    },
+    {
+      "timeMs": 177234,
+      "string": 1
+    },
+    {
+      "timeMs": 177890,
+      "string": 1
+    },
+    {
+      "timeMs": 178327,
+      "string": 1
+    },
+    {
+      "timeMs": 178983,
+      "string": 1
+    },
+    {
+      "timeMs": 179639,
+      "string": 1
+    },
+    {
+      "timeMs": 180076,
+      "string": 1
+    },
+    {
+      "timeMs": 181608,
+      "string": 1
+    },
+    {
+      "timeMs": 182046,
+      "string": 1
+    },
+    {
+      "timeMs": 183360,
+      "string": 1
+    },
+    {
+      "timeMs": 183798,
+      "string": 1
+    },
+    {
+      "timeMs": 185112,
+      "string": 1
+    },
+    {
+      "timeMs": 185550,
+      "string": 1
+    },
+    {
+      "timeMs": 186864,
+      "string": 1
+    },
+    {
+      "timeMs": 187301,
+      "string": 1
+    },
+    {
+      "timeMs": 188615,
+      "string": 1
+    },
+    {
+      "timeMs": 189053,
+      "string": 1
+    },
+    {
+      "timeMs": 190367,
+      "string": 1
+    },
+    {
+      "timeMs": 190805,
+      "string": 1
+    },
+    {
+      "timeMs": 192119,
+      "string": 1
+    },
+    {
+      "timeMs": 192557,
+      "string": 1
+    },
+    {
+      "timeMs": 194528,
+      "string": 0
+    },
+    {
+      "timeMs": 196055,
+      "string": 1
+    },
+    {
+      "timeMs": 196928,
+      "string": 0
+    },
+    {
+      "timeMs": 197800,
+      "string": 0
+    },
+    {
+      "timeMs": 201510,
+      "string": 0
+    },
+    {
+      "timeMs": 203037,
+      "string": 1
+    },
+    {
+      "timeMs": 203910,
+      "string": 0
+    },
+    {
+      "timeMs": 204782,
+      "string": 0
+    },
+    {
+      "timeMs": 208491,
+      "string": 0
+    },
+    {
+      "timeMs": 211776,
+      "string": 1
+    },
+    {
+      "timeMs": 215499,
+      "string": 2
+    },
+    {
+      "timeMs": 217032,
+      "string": 1
+    },
+    {
+      "timeMs": 218783,
+      "string": 0
+    },
+    {
+      "timeMs": 222432,
+      "string": 2
+    },
+    {
+      "timeMs": 223961,
+      "string": 1
+    },
+    {
+      "timeMs": 225708,
+      "string": 0
+    },
+    {
+      "timeMs": 228983,
+      "string": 2
+    },
+    {
+      "timeMs": 229419,
+      "string": 2
+    },
+    {
+      "timeMs": 231171,
+      "string": 2
+    },
+    {
+      "timeMs": 232923,
+      "string": 2
+    },
+    {
+      "timeMs": 234675,
+      "string": 2
+    },
+    {
+      "timeMs": 236427,
+      "string": 2
+    },
+    {
+      "timeMs": 238154,
+      "string": 2
+    },
+    {
+      "timeMs": 239891,
+      "string": 1
+    },
+    {
+      "timeMs": 241411,
+      "string": 2
+    },
+    {
+      "timeMs": 244885,
+      "string": 2
+    },
+    {
+      "timeMs": 248360,
+      "string": 2
+    },
+    {
+      "timeMs": 251834,
+      "string": 2
+    },
+    {
+      "timeMs": 255309,
+      "string": 2
+    },
+    {
+      "timeMs": 258783,
+      "string": 2
+    },
+    {
+      "timeMs": 262258,
+      "string": 2
+    },
+    {
+      "timeMs": 265732,
+      "string": 2
+    },
+    {
+      "timeMs": 269207,
+      "string": 2
+    },
+    {
+      "timeMs": 272670,
+      "string": 2
+    },
+    {
+      "timeMs": 276133,
+      "string": 2
+    },
+    {
+      "timeMs": 283058,
+      "string": 2
+    },
+    {
+      "timeMs": 286521,
+      "string": 2
+    },
+    {
+      "timeMs": 289983,
+      "string": 2
+    },
+    {
+      "timeMs": 293446,
+      "string": 2
+    }
+  ],
+  "audioOffsetMs": 150
+}

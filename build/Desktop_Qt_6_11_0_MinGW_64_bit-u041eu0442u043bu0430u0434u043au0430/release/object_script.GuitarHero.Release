@@ -1,0 +1,15 @@
+release/main.o
+release/mainwindow.o
+release/beatmaploader.o
+release/gamescreen.o
+release/menuscreen.o
+release/optionsscreen.o
+release/recordsscreen.o
+release/splashscreen.o
+release/qrc_resources.o
+release/moc_mainwindow.o
+release/moc_gamescreen.o
+release/moc_menuscreen.o
+release/moc_optionsscreen.o
+release/moc_recordsscreen.o
+release/moc_splashscreen.o

@@ -1,0 +1,22 @@
+<RCC>
+    <qresource prefix="/">
+        <file>assets/beatmaps/breaking_habit_easy.json</file>
+        <file>assets/beatmaps/breaking_habit_hard.json</file>
+        <file>assets/beatmaps/breaking_habit_medium.json</file>
+        <file>assets/beatmaps/demon_fire_easy.json</file>
+        <file>assets/beatmaps/demon_fire_hard.json</file>
+        <file>assets/beatmaps/demon_fire_medium.json</file>
+        <file>assets/beatmaps/heart_shaped_box_easy.json</file>
+        <file>assets/beatmaps/heart_shaped_box_hard.json</file>
+        <file>assets/beatmaps/heart_shaped_box_medium.json</file>
+        <file>assets/sounds/demon_fire.opus</file>
+        <file>assets/sounds/breaking_habit.opus</file>
+        <file>assets/sounds/heart_shaped_box.opus</file>
+        <file>assets/beatmaps/chiquitita_easy.json</file>
+        <file>assets/beatmaps/chiquitita_hard.json</file>
+        <file>assets/beatmaps/chiquitita_medium.json</file>
+        <file>assets/beatmaps/long_way_top_easy.json</file>
+        <file>assets/beatmaps/long_way_top_hard.json</file>
+        <file>assets/beatmaps/long_way_top_medium.json</file>
+    </qresource>
+</RCC>
